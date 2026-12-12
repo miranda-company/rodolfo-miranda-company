@@ -78,7 +78,6 @@
 .current-shelf__item {
   min-width: 0;
   border: 1px solid var(--line);
-  background: rgba(247, 243, 234, 0.78);
 }
 
 .current-shelf__item > a {
@@ -273,7 +272,6 @@
 .media-card {
   min-width: 0;
   border: 1px solid var(--line);
-  background: rgba(247, 243, 234, 0.78);
 }
 
 .media-card > a {
@@ -292,10 +290,9 @@
   display: flex;
   min-width: 0;
   flex-direction: column;
-  justify-content: space-between;
+  gap: 16px;
   border-right: 1px solid var(--line);
   padding: 13px 12px 14px;
-  background: rgba(238, 232, 220, 0.34);
 }
 
 .media-card__archive {

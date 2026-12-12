@@ -260,7 +260,6 @@
   display: block;
   width: 100%;
   border: 1px solid var(--line);
-  background: rgba(247, 243, 234, 0.88);
   transition:
     border-color var(--motion-duration-short) var(--motion-easing-standard),
     background-color var(--motion-duration-short) var(--motion-easing-standard);

@@ -46,6 +46,10 @@ Aquí unos cuantos. Por ahora todavía no tienen ningun orden en particular.
 - [Nathan Curtis](https://nathanacurtis.substack.com/) - Todo sobre sistemas de diseño.
 - [Positioning with April Dunford](https://www.positioning.show/episodes/) - Experta en posicionamineto y su podcast.
 - [AJ&Smart](https://www.youtube.com/@AJSmart/videos) - Todo sobre UX, canal de YouTube
-- [Shaders](https://shaders.com/) - Una librería *open source* de *shaders*
+- [Shaders](https://shaders.com/) - Una librería _open source_ de _shaders_
 - [Louise Filli](https://www.louisefili.com/) - Todo el trabajo de Louise Filli 👌
 - [Product Talk de Teresa Torres](https://www.producttalk.org/) - Todo sobre cómo descubrir qué construir y todo sobre desarrollo de producto.
+- [Google Design](https://design.google/) - Blog sobre diseño de Google.
+- [Marvin Schwaibold](https://www.marvinschwaibold.com/) - Diseñador interactivo con proyectos muy cool
+- [Dive Design Podcast](https://www.dive.club/episodes) - Design podcast
+- [Rasmus Andersson](https://rsms.me/) - Designer Figma, Spotify and Inter

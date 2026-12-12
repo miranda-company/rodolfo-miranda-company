@@ -23,7 +23,7 @@
 }
 
 .portfolio-intro h2 {
-  font-size: var(--text-h1);
+  font-size: var(--text-h2);
   line-height: 1;
 }
 
@@ -147,11 +147,6 @@
   color: var(--ink);
   text-decoration: none;
   transition: background-color var(--motion-duration-short) var(--motion-easing-standard);
-}
-
-.portfolio-card > a:hover,
-.portfolio-card > a:focus-visible {
-  background: rgba(238, 232, 220, 0.7);
 }
 
 .portfolio-card > a:focus-visible {
